@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>todo app</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section class="w-full">
+      <div class="max-w-[1440px] mx-auto my-8 flex justify-center">
+        <div
+          class="shadow-2xl border-[#ccc] w-[600px] p-5 flex flex-col items-center gap-5"
+        >
+          <!-- heading h1 -->
+          <h1
+            class="text-4xl font-extrabold uppercase underline underline-offset-4 decoration-red-300 tracking-widest"
+          >
+            my todo list
+          </h1>
+          <!-- para - intro -->
+          <p class="text-xl capitalize font-semibold tracking-widest">
+            organize your daily task
+          </p>
+
+          <!-- input task -->
+          <div class="w-full flex justify-between mt-2.5 mb-4">
+            <input
+              id="taskInput"
+              type="text"
+              placeholder="Enter your task"
+              class="border border-[#ccc] w-[80%] px-2 py-3 text-xl rounded-lg"
+            />
+            <button
+              id="addBtn"
+              class="w-[16%] bg-[blue] border border-blue-800 uppercase py-3 rounded-lg text-white font-semibold cursor-pointer"
+            >
+              add
+            </button>
+          </div>
+
+          <!-- task list -->
+          <ul id="taskList" class="flex flex-col w-full gap-3.5">
+            <!-- <li
+              class="w-full border p-3.5 text-xl capitalize rounded-xl flex justify-between items-center"
+            >
+              <span class="w-[80%]">task1</span>
+              <button
+                class="w-[18%] bg-[red] text-white py-2 rounded-xl capitalize"
+              >
+                delete
+              </button>
+            </li> -->
+          </ul>
+
+          <!-- delete all btn -->
+          <button
+            id="alldelete"
+            class="w-full bg-[red] rounded-lg py-3.5 font-semibold text-white capitalize tracking-wider cursor-pointer"
+          >
+            delete all task
+          </button>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="custom.js"></script>
+</html>
